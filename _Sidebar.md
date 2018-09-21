@@ -1,0 +1,3 @@
+- [**Home**](https://github.com/kris701/NDX/wiki)
+- [**How to use**](https://github.com/kris701/NDX/wiki/How-to-use)
+- [**Version History**](https://github.com/kris701/NDX/wiki/Version-History)
