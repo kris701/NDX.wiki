@@ -1,6 +1,6 @@
 ### Table of Content
 
-* [Overview](https://github.com/kris701/ArduLED/wiki/Requirements-and-setup#what-you-need)
+* [Overview](https://github.com/kris701/NDX/wiki/How-to-use#overview)
 
 ### Overview
 
