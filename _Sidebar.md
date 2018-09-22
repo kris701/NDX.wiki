@@ -1,3 +1,6 @@
 - [**Home**](https://github.com/kris701/NDX/wiki)
 - [**How to use**](https://github.com/kris701/NDX/wiki/How-to-use)
+  - [DragBar](https://github.com/kris701/NDX/wiki/DragBar)
+  - [Sizable Window](https://github.com/kris701/NDX/wiki/Sizable-Window)
+  - [ScrollBars](https://github.com/kris701/NDX/wiki/ScrollBars)
 - [**Version History**](https://github.com/kris701/NDX/wiki/Version-History)
