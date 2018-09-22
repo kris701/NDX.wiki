@@ -1,6 +1,9 @@
 ### Table of Content
 
 * [Overview](https://github.com/kris701/NDX/wiki/How-to-use#overview)
+  * [DragBar](https://github.com/kris701/NDX/wiki/DragBar)
+  * [Sizable Window](https://github.com/kris701/NDX/wiki/Sizable-Window)
+  * [ScrollBars](https://github.com/kris701/NDX/wiki/ScrollBars)
 
 ### Overview
 
